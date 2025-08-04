@@ -1,0 +1,17 @@
+C:\Users\User\source\repos\AMSAutoConnectionManager\obj\Debug\net8.0-windows\AMSAutoConnectionManager.MainForm.resources
+C:\Users\User\source\repos\AMSAutoConnectionManager\obj\Debug\net8.0-windows\AMSAutoConnectionManager.csproj.GenerateResource.cache
+C:\Users\User\source\repos\AMSAutoConnectionManager\obj\Debug\net8.0-windows\AMSAutoConnectionManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\AMSAutoConnectionManager\obj\Debug\net8.0-windows\AMSAutoConnectionManager.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\AMSAutoConnectionManager\obj\Debug\net8.0-windows\AMSAutoConnectionManager.AssemblyInfo.cs
+C:\Users\User\source\repos\AMSAutoConnectionManager\obj\Debug\net8.0-windows\AMSAutoConnectionManager.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\AMSAutoConnectionManager\bin\Debug\net8.0-windows\AMSAutoConnectionManager.exe
+C:\Users\User\source\repos\AMSAutoConnectionManager\bin\Debug\net8.0-windows\AMSAutoConnectionManager.deps.json
+C:\Users\User\source\repos\AMSAutoConnectionManager\bin\Debug\net8.0-windows\AMSAutoConnectionManager.runtimeconfig.json
+C:\Users\User\source\repos\AMSAutoConnectionManager\bin\Debug\net8.0-windows\AMSAutoConnectionManager.dll
+C:\Users\User\source\repos\AMSAutoConnectionManager\bin\Debug\net8.0-windows\AMSAutoConnectionManager.pdb
+C:\Users\User\source\repos\AMSAutoConnectionManager\obj\Debug\net8.0-windows\AMSAutoConnectionManager.dll
+C:\Users\User\source\repos\AMSAutoConnectionManager\obj\Debug\net8.0-windows\refint\AMSAutoConnectionManager.dll
+C:\Users\User\source\repos\AMSAutoConnectionManager\obj\Debug\net8.0-windows\AMSAutoConnectionManager.pdb
+C:\Users\User\source\repos\AMSAutoConnectionManager\obj\Debug\net8.0-windows\AMSAutoConnectionManager.genruntimeconfig.cache
+C:\Users\User\source\repos\AMSAutoConnectionManager\obj\Debug\net8.0-windows\ref\AMSAutoConnectionManager.dll
+C:\Users\User\source\repos\AMSAutoConnectionManager\bin\Debug\net8.0-windows\configSource.xml

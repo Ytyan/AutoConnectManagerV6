@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<configSource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<anyType xsi:name="Virtual Setup">
+		<TCPsource>127.0.0.1</TCPsource>
+		<Host>CLDHKGIAUT015</Host>
+		<Market>JP</Market>
+		<Port>12345</Port>
+		<ConnectAtStart>true</ConnectAtStart>
+	</anyType>
+	<anyType xsi:name="Virtual Setup">
+		<TCPsource>127.0.0.1</TCPsource>
+		<Host>CLDHKGIAUT015</Host>
+		<Market>JP</Market>
+		<Port>12346</Port>
+		<ConnectAtStart>true</ConnectAtStart>
+	</anyType>
+	<anyType xsi:name="Virtual Setup">
+		<TCPsource>127.0.0.1</TCPsource>
+		<Host>CLDHKGIAUT008</Host>
+		<Market>KR</Market>
+		<Port>22345</Port>
+		<ConnectAtStart>false</ConnectAtStart>
+	</anyType>
+</configSource>

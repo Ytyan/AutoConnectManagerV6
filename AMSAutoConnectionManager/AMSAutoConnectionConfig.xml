@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AMSAutoConnectionConfig>
+	<refreshTimeinSec>5</refreshTimeinSec>
+	<AutoSplit>true</AutoSplit>
+	<instanceList>
+		<instance>
+			<Name>CLDHKGIAUT015</Name>
+			<markets>JP</markets>
+			<AutoConnect>true</AutoConnect>
+			<Port>12345</Port>
+		</instance>
+		<instance>
+			<Name>CLDHKGIAUT015</Name>
+			<markets>JP</markets>
+			<AutoConnect>true</AutoConnect>
+			<Port>12346</Port>
+		</instance>
+		<instance>
+			<Name>CLDHKGIAUT008</Name>
+			<markets>KR</markets>
+			<AutoConnect>false</AutoConnect>
+			<Port>22345</Port>
+		</instance>
+	</instanceList>
+</AMSAutoConnectionConfig>
